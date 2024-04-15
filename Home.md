@@ -13,6 +13,12 @@ c3 --done-string " " --undone-string "✕ " -H ""
 #### Toggle show done to-dos
 ![toggle-show-done](https://github.com/nimaaskarian/c3/assets/88832088/327f3cf0-86c3-4261-b0ee-da36a8e234c8)
 
+#### Read from file (undo unsaved changes)
+Note that the `*` at the right of the title disappears when you do this, As the to-do list isn't changed anymore. Same goes for [saving the changes](#Save-changes).
+![read-from-file](https://github.com/nimaaskarian/c3/assets/88832088/6fc00f82-27af-473b-9d01-6fe89ad5b93f)
+#### Save changes
+![write-to-file](https://github.com/nimaaskarian/c3/assets/88832088/1154e25f-06af-49a8-9d8a-4c9195e83bbf)
+
 
 ## Navigations
 #### Basic navigation
