@@ -1,2 +1,2 @@
-- Get started
-    * [Basic usage](./Basic-usage)
+- 🌲 [Home]
+    * 👶 [Getting started](./Getting-started)
