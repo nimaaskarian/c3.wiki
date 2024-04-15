@@ -8,6 +8,9 @@ c3 --done-string " " --undone-string "✕ " -H ""
 ```
 ## Basic usage
 #### Toggle to-do as done
+![toggle-done](https://github.com/nimaaskarian/c3/assets/88832088/b004b353-73e1-4811-8eba-cb287a68945d)
+
+#### Toggle show done to-dos
 
 ## Navigations
 #### Basic navigation
