@@ -11,6 +11,8 @@ c3 --done-string " " --undone-string "✕ " -H ""
 ![toggle-done](https://github.com/nimaaskarian/c3/assets/88832088/b004b353-73e1-4811-8eba-cb287a68945d)
 
 #### Toggle show done to-dos
+![toggle-show-done](https://github.com/nimaaskarian/c3/assets/88832088/327f3cf0-86c3-4261-b0ee-da36a8e234c8)
+
 
 ## Navigations
 #### Basic navigation
